@@ -1,0 +1,32 @@
+{
+  "symbol": "EURUSD",
+  "timeframe": "H1",
+  "magic_number": 123456,
+  "check_interval": 60,
+  
+  "strategy": {
+    "rsi_period": 14,
+    "rsi_overbought": 70,
+    "rsi_oversold": 30,
+    "macd_fast": 12,
+    "macd_slow": 26,
+    "macd_signal": 9,
+    "ema_fast": 20,
+    "ema_slow": 50,
+    "sma_trend": 200,
+    "bb_period": 20,
+    "bb_std": 2,
+    "atr_period": 14,
+    "atr_multiplier": 2.0
+  },
+  
+  "risk_management": {
+    "risk_percent": 1.0,
+    "max_risk_percent": 2.0,
+    "risk_reward_ratio": 2.0,
+    "max_daily_loss": 5.0,
+    "max_open_trades": 3,
+    "max_lot_size": 10.0,
+    "min_balance": 100
+  }
+}
